@@ -1,0 +1,36 @@
+{
+  "id": "./",
+  "name": "Nightlist — Offline To-do List",
+  "short_name": "Nightlist",
+  "description": "A private, local-first task manager with an AMOLED-black interface. Works offline after installation and initial caching.",
+  "lang": "en-IN",
+  "start_url": "./?view=all",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add a task",
+      "short_name": "Add task",
+      "description": "Open Nightlist directly to create a task.",
+      "url": "./?view=add",
+      "icons": [{ "src": "./icons/shortcut-add.png", "sizes": "96x96", "type": "image/png" }]
+    },
+    {
+      "name": "Today's tasks",
+      "short_name": "Today",
+      "description": "Open your overdue and due-today task list.",
+      "url": "./?view=today",
+      "icons": [{ "src": "./icons/shortcut-today.png", "sizes": "96x96", "type": "image/png" }]
+    }
+  ]
+}
